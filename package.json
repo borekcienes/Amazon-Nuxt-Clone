@@ -1,0 +1,33 @@
+{
+  "name": "amazon-tr-nuxt-clone",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Amazon.com.tr E-Ticaret Klonu - Nuxt 3, Vue 3, TypeScript, Pinia, SSR/SSG/CSR, Express API, Firebase, Atomic Design",
+  "type": "module",
+  "scripts": {
+    "api": "node server-api/index.mjs",
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "firebase": "^10.12.5",
+    "lucide-vue-next": "^0.427.0",
+    "nuxt": "^3.13.2",
+    "pinia": "^2.2.2",
+    "@pinia/nuxt": "^0.5.4",
+    "@nuxtjs/tailwindcss": "^6.12.1",
+    "vue": "^3.4.38",
+    "vue-router": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.4.1",
+    "typescript": "^5.5.4",
+    "vue-tsc": "^2.1.4"
+  }
+}
