@@ -1,0 +1,199 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #0f1111;
+    background-color: #e3e6e6;
+  }
+
+  html.dark {
+    color: #f1f5f9;
+    background-color: #0f172a;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+}
+
+@layer components {
+  .amazon-btn-yellow {
+    @apply inline-flex items-center justify-center rounded-full border border-[#FCD200] bg-[#FFD814] px-4 py-2 text-[13px] font-medium text-[#0F1111] shadow-[0_2px_5px_0_rgba(213,217,217,0.5)] transition hover:border-[#F2C200] hover:bg-[#F7CA00] active:bg-[#F0B800] disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none focus:ring-2 focus:ring-[#007185] focus:ring-offset-1;
+  }
+
+  .amazon-btn-orange {
+    @apply inline-flex items-center justify-center rounded-full border border-[#FF8F00] bg-[#FFA41C] px-4 py-2 text-[13px] font-medium text-[#0F1111] shadow-[0_2px_5px_0_rgba(213,217,217,0.5)] transition hover:border-[#E87A00] hover:bg-[#FA8900] active:bg-[#E47911] disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none focus:ring-2 focus:ring-[#007185] focus:ring-offset-1;
+  }
+
+  .amazon-btn-secondary {
+    @apply inline-flex items-center justify-center rounded-lg border border-[#D5D9D9] bg-white px-3.5 py-1.5 text-[13px] font-medium text-[#0F1111] shadow-[0_2px_5px_0_rgba(213,217,217,0.5)] transition hover:bg-[#F7FAFA] dark:bg-slate-800 dark:border-slate-600 dark:text-slate-100 dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-[#007185] focus:ring-offset-1;
+  }
+
+  .amazon-link {
+    @apply text-[#007185] hover:text-[#C7511F] hover:underline dark:text-[#38BDF8] dark:hover:text-[#FBBF24] cursor-pointer;
+  }
+
+  .amazon-nav-item {
+    @apply border border-transparent rounded-sm px-2 py-1.5 hover:border-white transition-colors cursor-pointer;
+  }
+
+  .amazon-input {
+    @apply w-full rounded-[4px] border border-[#888C8C] bg-white px-2.5 py-1.5 text-[13px] text-[#0F1111] shadow-[0_1px_2px_rgba(15,17,17,0.15)_inset] focus:border-[#007185] focus:outline-none focus:ring-[3px] focus:ring-[#C8F3FA] dark:bg-slate-900 dark:border-slate-600 dark:text-slate-100;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.line-clamp-1 {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* === Smooth Page, Layout, Drawer, Modal & Dropdown Transitions === */
+.page-enter-active,
+.page-leave-active {
+  transition: opacity 0.24s cubic-bezier(0.22, 1, 0.36, 1), transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.page-enter-from {
+  opacity: 0;
+  transform: translateY(10px);
+}
+.page-leave-to {
+  opacity: 0;
+  transform: translateY(-6px);
+}
+
+.layout-enter-active,
+.layout-leave-active {
+  transition: opacity 0.2s ease;
+}
+.layout-enter-from,
+.layout-leave-to {
+  opacity: 0;
+}
+
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.26s ease;
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+.drawer-left-enter-active,
+.drawer-left-leave-active,
+.drawer-right-enter-active,
+.drawer-right-leave-active {
+  transition: opacity 0.26s ease;
+}
+.drawer-left-enter-active aside,
+.drawer-left-leave-active aside,
+.drawer-right-enter-active aside,
+.drawer-right-leave-active aside {
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.drawer-left-enter-from,
+.drawer-left-leave-to,
+.drawer-right-enter-from,
+.drawer-right-leave-to {
+  opacity: 0;
+}
+.drawer-left-enter-from aside,
+.drawer-left-leave-to aside {
+  transform: translateX(-100%);
+}
+.drawer-right-enter-from aside,
+.drawer-right-leave-to aside {
+  transform: translateX(100%);
+}
+
+.modal-pop-enter-active,
+.modal-pop-leave-active {
+  transition: opacity 0.22s ease;
+}
+.modal-pop-enter-active .modal-panel,
+.modal-pop-leave-active .modal-panel {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
+}
+.modal-pop-enter-from,
+.modal-pop-leave-to {
+  opacity: 0;
+}
+.modal-pop-enter-from .modal-panel,
+.modal-pop-leave-to .modal-panel {
+  opacity: 0;
+  transform: scale(0.95) translateY(8px);
+}
+
+.dropdown-pop-enter-active,
+.dropdown-pop-leave-active {
+  transition: opacity 0.18s ease, transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+  transform-origin: top center;
+}
+.dropdown-pop-enter-from,
+.dropdown-pop-leave-to {
+  opacity: 0;
+  transform: translateY(-6px) scale(0.98);
+}
+
+.carousel-track {
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+}
+.carousel-track > * {
+  scroll-snap-align: start;
+}
+
+.card-lift {
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.26s ease;
+}
+.card-lift:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px -8px rgba(15, 17, 17, 0.18);
+}
+
+.tile-zoom {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.tile-zoom:hover {
+  transform: scale(1.03);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-enter-active,
+  .page-leave-active,
+  .drawer-left-enter-active aside,
+  .drawer-left-leave-active aside,
+  .drawer-right-enter-active aside,
+  .drawer-right-leave-active aside,
+  .modal-pop-enter-active .modal-panel,
+  .modal-pop-leave-active .modal-panel,
+  .dropdown-pop-enter-active,
+  .dropdown-pop-leave-active,
+  .card-lift,
+  .tile-zoom {
+    transition-duration: 0.01ms !important;
+  }
+}
