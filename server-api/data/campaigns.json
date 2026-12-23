@@ -1,0 +1,50 @@
+[
+  {
+    "id": "c-1",
+    "slug": "yilin-son-firsatlari",
+    "title": "Yılın Son Fırsatları",
+    "subtitle": "Her gün yeni indirimlerle listeni tamamla!",
+    "badge": "14-25 Aralık",
+    "discountText": "%35'e varan indirim",
+    "bgFrom": "#FF5E00",
+    "bgTo": "#C84300",
+    "linkTo": "/deals",
+    "endDate": "2026-12-25"
+  },
+  {
+    "id": "c-2",
+    "slug": "moda-gunleri",
+    "title": "Moda Ürünleri",
+    "subtitle": "Spor ayakkabı, çanta ve aksesuarda sezon avantajları",
+    "badge": "Yılın Son Fırsatları",
+    "discountText": "Peşin fiyatına 9 taksit",
+    "bgFrom": "#047A40",
+    "bgTo": "#025E30",
+    "linkTo": "/category/moda",
+    "endDate": "2026-12-25"
+  },
+  {
+    "id": "c-3",
+    "slug": "sepet-indirimi",
+    "title": "1500 TL'ye 350 TL indirim",
+    "subtitle": "750 TL'ye 150 TL, seçili bakım ve ev ürünlerinde",
+    "badge": "Yılın Son Fırsatları",
+    "discountText": "Sepette otomatik indirim",
+    "bgFrom": "#065F46",
+    "bgTo": "#D4A017",
+    "linkTo": "/deals",
+    "endDate": "2026-12-30"
+  },
+  {
+    "id": "c-4",
+    "slug": "spor-outdoor",
+    "title": "Spor ve Outdoor",
+    "subtitle": "Enerjini yükseltecek fitness ve kamp fırsatları",
+    "badge": "Yılın Son Fırsatları",
+    "discountText": "Peşin fiyatına 9 taksit",
+    "bgFrom": "#F43F5E",
+    "bgTo": "#E11D48",
+    "linkTo": "/category/spor",
+    "endDate": "2026-12-28"
+  }
+]

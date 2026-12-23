@@ -1,0 +1,38 @@
+[
+  {
+    "id": "f-1",
+    "category": "Sipariş ve Kargo",
+    "question": "Siparişimi nasıl takip edebilirim?",
+    "answer": "Üst menüdeki İadeler ve Siparişler bağlantısından veya Hesabım > Siparişlerim sayfasından tüm siparişlerinizi ve tahmini teslimat tarihlerini görebilirsiniz."
+  },
+  {
+    "id": "f-2",
+    "category": "Kargo",
+    "question": "Ücretsiz kargo limiti nedir?",
+    "answer": "Prime üyeleri alt limit olmadan ücretsiz kargo avantajından yararlanır. Standart siparişlerde 350 TL ve üzeri alışverişlerde kargo ücretsizdir."
+  },
+  {
+    "id": "f-3",
+    "category": "İade",
+    "question": "İade ve değişim süresi kaç gündür?",
+    "answer": "Uygun ürünler teslimat tarihinden itibaren 30 gün içinde ücretsiz olarak iade edilebilir."
+  },
+  {
+    "id": "f-4",
+    "category": "Ödeme",
+    "question": "Promosyon kodlarını nasıl kullanabilirim?",
+    "answer": "Ödeme ekranındaki Promosyon Kodu alanına AMAZON10 (%10 indirim) veya PRIME50 (50 TL indirim) kodlarını girebilirsiniz."
+  },
+  {
+    "id": "f-5",
+    "category": "Teknik",
+    "question": "Express API ve Firebase olmadan proje çalışır mı?",
+    "answer": "Evet. Express sunucusu yerel JSON verilerini sunar (npm run api). Firebase anahtarları boşsa kullanıcı verileri otomatik olarak Demo/LocalStorage modunda saklanır."
+  },
+  {
+    "id": "f-6",
+    "category": "Hesap",
+    "question": "Şifremi unuttum, ne yapmalıyım?",
+    "answer": "Giriş ekranındaki Şifremi Unuttum bağlantısından sıfırlama isteği gönderebilirsiniz."
+  }
+]

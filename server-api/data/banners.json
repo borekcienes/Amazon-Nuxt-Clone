@@ -1,0 +1,29 @@
+[
+  {
+    "id": "bn-1",
+    "title": "Gerçek indirimlerle listeni tamamla!",
+    "subtitle": "Her gün yeni fırsatlar",
+    "ctaText": "Fırsatları Keşfet",
+    "ctaLink": "/deals",
+    "position": "hero-left",
+    "bgColor": "#F95700"
+  },
+  {
+    "id": "bn-2",
+    "title": "Tek üyelik, birden fazla ayrıcalık",
+    "subtitle": "Prime ile bedava hızlı kargo",
+    "ctaText": "Avantajları Keşfet",
+    "ctaLink": "/prime",
+    "position": "hero-top",
+    "bgColor": "#0073E6"
+  },
+  {
+    "id": "bn-3",
+    "title": "Premium bakım ve kozmetik mağazası",
+    "subtitle": "Seçili ürünlerde ekstra avantaj",
+    "ctaText": "Mağazaya Git",
+    "ctaLink": "/category/kozmetik",
+    "position": "strip",
+    "bgColor": "#C83755"
+  }
+]
