@@ -1,0 +1,92 @@
+[
+  {
+    "id": "b-1",
+    "slug": "novatech",
+    "name": "NovaTech",
+    "description": "Yüksek performanslı dizüstü bilgisayar, monitör ve tablet serileri",
+    "country": "Almanya",
+    "featuredCategory": "bilgisayar",
+    "accentColor": "#1E293B"
+  },
+  {
+    "id": "b-2",
+    "slug": "soniq",
+    "name": "Soniq",
+    "description": "Gürültü engelleyici kulaklık ve taşınabilir ses sistemleri",
+    "country": "Japonya",
+    "featuredCategory": "elektronik",
+    "accentColor": "#007185"
+  },
+  {
+    "id": "b-3",
+    "slug": "zenphone",
+    "name": "ZenPhone",
+    "description": "Yeni nesil 5G akıllı telefon ve mobil aksesuar ailesi",
+    "country": "Güney Kore",
+    "featuredCategory": "telefon",
+    "accentColor": "#0F766E"
+  },
+  {
+    "id": "b-4",
+    "slug": "aerocook",
+    "name": "AeroCook",
+    "description": "Akıllı airfryer ve tam otomatik espresso kahve makineleri",
+    "country": "Hollanda",
+    "featuredCategory": "mutfak",
+    "accentColor": "#EA580C"
+  },
+  {
+    "id": "b-5",
+    "slug": "cleanbot",
+    "name": "CleanBot",
+    "description": "LiDAR navigasyonlu robot süpürge ve akıllı ev teknolojileri",
+    "country": "İsveç",
+    "featuredCategory": "ev-yasam",
+    "accentColor": "#14B8A6"
+  },
+  {
+    "id": "b-6",
+    "slug": "keyforge",
+    "name": "KeyForge",
+    "description": "Programlanabilir mekanik klavyeler ve ergonomik fareler",
+    "country": "İsviçre",
+    "featuredCategory": "bilgisayar",
+    "accentColor": "#374151"
+  },
+  {
+    "id": "b-7",
+    "slug": "velorun",
+    "name": "VeloRun",
+    "description": "Koşu ayakkabıları, sırt çantaları ve outdoor ekipmanları",
+    "country": "ABD",
+    "featuredCategory": "moda",
+    "accentColor": "#2563EB"
+  },
+  {
+    "id": "b-8",
+    "slug": "dermapure",
+    "name": "DermaPure",
+    "description": "Dermatolojik testli cilt bakımı ve güneş koruma ürünleri",
+    "country": "Fransa",
+    "featuredCategory": "kozmetik",
+    "accentColor": "#DB2777"
+  },
+  {
+    "id": "b-9",
+    "slug": "bricklab",
+    "name": "BrickLab",
+    "description": "Eğitici yapı setleri ve koleksiyonluk mühendislik modelleri",
+    "country": "Danimarka",
+    "featuredCategory": "oyuncak",
+    "accentColor": "#DC2626"
+  },
+  {
+    "id": "b-10",
+    "slug": "atlaspress",
+    "name": "AtlasPress",
+    "description": "Yazılım mühendisliği, bilim ve kişisel gelişim yayınları",
+    "country": "Türkiye",
+    "featuredCategory": "kitap",
+    "accentColor": "#1D4ED8"
+  }
+]

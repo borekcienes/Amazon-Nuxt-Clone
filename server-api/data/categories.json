@@ -1,0 +1,142 @@
+[
+  {
+    "id": "elektronik",
+    "slug": "elektronik",
+    "name": "Elektronik",
+    "description": "Kulaklık, hoparlör, akıllı saat ve ses sistemleri",
+    "accentColor": "#007185",
+    "subcategories": [
+      "Kulaklık",
+      "Hoparlör",
+      "Akıllı Saat",
+      "Kamera"
+    ],
+    "image": "/images/products/elektronik.jpg"
+  },
+  {
+    "id": "bilgisayar",
+    "slug": "bilgisayar",
+    "name": "Bilgisayar",
+    "description": "Dizüstü bilgisayar, monitör, klavye, mouse ve tablet",
+    "accentColor": "#232F3E",
+    "subcategories": [
+      "Laptop",
+      "Monitör",
+      "Klavye",
+      "Mouse"
+    ],
+    "image": "/images/products/bilgisayar.jpg"
+  },
+  {
+    "id": "telefon",
+    "slug": "telefon",
+    "name": "Cep Telefonu",
+    "description": "Akıllı telefonlar, kılıflar ve hızlı şarj ürünleri",
+    "accentColor": "#0F766E",
+    "subcategories": [
+      "Akıllı Telefon",
+      "Kılıf",
+      "Şarj Aleti",
+      "Powerbank"
+    ],
+    "image": "/images/products/telefon.jpg"
+  },
+  {
+    "id": "ev-yasam",
+    "slug": "ev-yasam",
+    "name": "Ev ve Yaşam",
+    "description": "Robot süpürge, termos, aydınlatma ve düzenleyiciler",
+    "accentColor": "#B45309",
+    "subcategories": [
+      "Robot Süpürge",
+      "Termos",
+      "Aydınlatma",
+      "Dekorasyon"
+    ],
+    "image": "/images/products/ev-yasam.jpg"
+  },
+  {
+    "id": "mutfak",
+    "slug": "mutfak",
+    "name": "Mutfak",
+    "description": "Kahve makinesi, airfryer ve mutfak gereçleri",
+    "accentColor": "#9A3412",
+    "subcategories": [
+      "Espresso",
+      "Airfryer",
+      "Blender",
+      "Tencere Seti"
+    ],
+    "image": "/images/products/mutfak.jpg"
+  },
+  {
+    "id": "kitap",
+    "slug": "kitap",
+    "name": "Kitap",
+    "description": "Yazılım, edebiyat, kişisel gelişim ve bilim kitapları",
+    "accentColor": "#1D4ED8",
+    "subcategories": [
+      "Yazılım",
+      "Roman",
+      "Kişisel Gelişim",
+      "Tarih"
+    ],
+    "image": "/images/products/kitap.jpg"
+  },
+  {
+    "id": "moda",
+    "slug": "moda",
+    "name": "Moda",
+    "description": "Spor ayakkabı, çanta, giyim ve aksesuar",
+    "accentColor": "#7C3AED",
+    "subcategories": [
+      "Spor Ayakkabı",
+      "Sırt Çantası",
+      "Saat",
+      "Giyim"
+    ],
+    "image": "/images/products/moda.jpg"
+  },
+  {
+    "id": "oyuncak",
+    "slug": "oyuncak",
+    "name": "Oyuncak ve Oyun",
+    "description": "Yapı setleri, kutu oyunları ve eğitici oyuncaklar",
+    "accentColor": "#DC2626",
+    "subcategories": [
+      "Yapı Seti",
+      "Kutu Oyunu",
+      "Figür",
+      "Aksesuar"
+    ],
+    "image": "/images/products/oyuncak.jpg"
+  },
+  {
+    "id": "kozmetik",
+    "slug": "kozmetik",
+    "name": "Sağlık ve Bakım",
+    "description": "Cilt bakımı, güneş kremi, saç bakımı ve parfüm",
+    "accentColor": "#DB2777",
+    "subcategories": [
+      "Cilt Bakımı",
+      "Güneş Kremi",
+      "Saç Bakımı",
+      "Parfüm"
+    ],
+    "image": "/images/products/kozmetik.jpg"
+  },
+  {
+    "id": "spor",
+    "slug": "spor",
+    "name": "Spor ve Outdoor",
+    "description": "Fitness ekipmanları, koşu ve kamp malzemeleri",
+    "accentColor": "#059669",
+    "subcategories": [
+      "Dambıl",
+      "Yoga",
+      "Koşu",
+      "Kamp"
+    ],
+    "image": "/images/products/spor.jpg"
+  }
+]
