@@ -140,4 +140,4 @@ amazon-tr-nuxt/
 
 - Ödeme ve sipariş onay akışları simülasyondur; gerçek ödeme altyapısına bağlı değildir.
 - Canlı Amazon.com.tr API veya görselleri kullanılmaz; tüm ürünler çevrimdışı çalışan sentetik SVG illüstrasyonlarla sunulur.
-- GitHub/GitLab teslimi için projeyi yerel deponuzda modül bazlı anlamlı commit'lere (≥ 50 commit) bölerek göndermeniz önerilir.
+
