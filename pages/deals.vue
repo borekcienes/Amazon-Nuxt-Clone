@@ -12,7 +12,7 @@ useSeoMeta({
 </script>
 
 <template>
-  <div class="w-full px-3 sm:px-4 lg:px-5 py-4 space-y-4">
+  <div class="max-w-[1380px] mx-auto px-3 sm:px-4 py-4 space-y-4">
     <div class="rounded-xl bg-gradient-to-r from-[#CC0C39] to-[#ff6a00] text-white p-6 shadow flex flex-col sm:flex-row sm:items-center justify-between gap-4">
       <div>
         <h1 class="text-2xl font-extrabold">Günün Fırsatları</h1>

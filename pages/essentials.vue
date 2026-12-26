@@ -12,7 +12,7 @@ useSeoMeta({
 </script>
 
 <template>
-  <div class="w-full px-3 sm:px-4 lg:px-5 py-4 space-y-4">
+  <div class="max-w-[1280px] mx-auto px-3 sm:px-4 py-4 space-y-4">
     <div class="rounded-xl bg-gradient-to-r from-[#ff6a00] to-[#ff9900] text-white p-6 shadow">
       <h1 class="text-2xl sm:text-3xl font-extrabold">Günlük İhtiyaçlar</h1>
       <p class="text-sm opacity-95 mt-1">Ne lazımsa kapında, evde eksik bırakma. Prime üyelerine özel 1000 TL ve üzeri %10 indirim!</p>

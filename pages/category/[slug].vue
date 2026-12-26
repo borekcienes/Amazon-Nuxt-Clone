@@ -70,7 +70,7 @@ useSeoMeta({
 </script>
 
 <template>
-  <div class="w-full px-3 sm:px-4 lg:px-5 py-4">
+  <div :class="['moda'].includes(slug) ? 'max-w-[1280px] mx-auto px-3 sm:px-4 py-4' : 'w-full px-3 sm:px-4 lg:px-5 py-4'">
     <MoleculesBreadcrumb
       :items="[
         { label: 'Ana Sayfa', to: '/' },

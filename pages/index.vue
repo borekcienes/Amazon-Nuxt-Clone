@@ -125,7 +125,7 @@ useSeoMeta({
 </script>
 
 <template>
-  <div class="w-full px-2 sm:px-3 lg:px-4 py-3 space-y-5">
+  <div class="max-w-[1460px] mx-auto px-3 sm:px-4 py-3 space-y-5">
     <!-- API offline notice -->
     <div
       v-if="apiError"

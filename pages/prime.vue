@@ -30,7 +30,7 @@ useSeoMeta({
 </script>
 
 <template>
-  <div class="w-full px-3 sm:px-4 lg:px-5 py-6 space-y-6">
+  <div class="max-w-[1200px] mx-auto px-3 sm:px-4 py-6 space-y-6">
     <div class="rounded-2xl bg-gradient-to-r from-[#003b8e] to-[#00A8E1] text-white p-8 sm:p-12 shadow-lg text-center space-y-4">
       <p class="text-sm font-bold uppercase tracking-widest opacity-90">amazon prime</p>
       <h1 class="text-3xl sm:text-4xl font-extrabold">Tek üyelik, birden fazla ayrıcalık</h1>

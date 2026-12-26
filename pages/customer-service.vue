@@ -34,7 +34,7 @@ useSeoMeta({
 </script>
 
 <template>
-  <div class="space-y-6">
+  <div class="max-w-[1000px] mx-auto px-3 sm:px-4 py-6 space-y-6">
     <div class="bg-[#007185] text-white py-8 px-4">
       <div class="max-w-[1200px] mx-auto space-y-4">
         <h1 class="text-2xl sm:text-3xl font-extrabold">Size nasıl yardımcı olabiliriz?</h1>
