@@ -58,6 +58,8 @@ export default defineNuxtConfig({
     '/essentials': { ssr: true },
     '/gift-cards': { ssr: true },
     '/premium-beauty': { ssr: true },
+    '/evcil-hayvan': { ssr: true },
+    '/video-oyunu': { ssr: true },
     '/customer-service': { prerender: true },
     '/history': { ssr: false },
 

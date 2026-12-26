@@ -18,8 +18,8 @@ const leftLinks = [
 
 const rightLinks = [
   { label: 'Bilgisayar', to: '/category/bilgisayar' },
-  { label: 'Evcil Hayvan', to: '/category/ev-yasam' },
-  { label: 'Video Oyunu ve Konsol', to: '/category/oyuncak' }
+  { label: 'Evcil Hayvan', to: '/evcil-hayvan' },
+  { label: 'Video Oyunu ve Konsol', to: '/video-oyunu' }
 ]
 </script>
 
