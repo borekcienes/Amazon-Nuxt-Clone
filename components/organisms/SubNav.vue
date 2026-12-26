@@ -4,19 +4,22 @@ import { useUiStore } from '~/stores/ui'
 const ui = useUiStore()
 const showPrimeMenu = ref(false)
 
-const navLinks = [
+const leftLinks = [
+  { label: 'Günün Fırsatları', to: '/deals' },
   { label: 'Çok Satanlar', to: '/bestsellers' },
-  { label: 'Elektronik', to: '/category/elektronik' },
-  { label: 'Kitap', to: '/category/kitap' },
-  { label: 'Bilgisayar', to: '/category/bilgisayar' },
-  { label: 'Gözatma Geçmişi', to: '/history' },
-  { label: 'Sağlık ve Bakım', to: '/category/kozmetik' },
-  { label: 'Hediye Kartları', to: '/gift-cards' },
   { label: 'Günlük İhtiyaçlar', to: '/essentials' },
+  { label: 'Kitap', to: '/category/kitap' },
+  { label: 'Prime Video', to: '/prime' },
   { label: 'Yeni Çıkanlar', to: '/new-releases' },
   { label: 'Moda', to: '/category/moda' },
-  { label: 'Günün Fırsatları', to: '/deals' },
+  { label: 'Elektronik', to: '/category/elektronik' },
   { label: 'Müşteri Hizmetleri', to: '/customer-service' }
+]
+
+const rightLinks = [
+  { label: 'Bilgisayar', to: '/category/bilgisayar' },
+  { label: 'Evcil Hayvan', to: '/category/ev-yasam' },
+  { label: 'Video Oyunu ve Konsol', to: '/category/oyuncak' }
 ]
 </script>
 
@@ -32,16 +35,16 @@ const navLinks = [
         <span>Tümü</span>
       </button>
 
-      <button
-        type="button"
-        class="shrink-0 inline-flex items-center gap-1 rounded-full bg-white text-[#131921] px-2.5 py-0.5 text-xs font-bold hover:bg-cyan-50 transition-all hover:scale-[1.02] active:scale-[0.98]"
-        @click="ui.isAlexaOpen = true"
+      <NuxtLink
+        v-for="item in leftLinks"
+        :key="item.label"
+        :to="item.to"
+        class="shrink-0 px-2 py-1 rounded border border-transparent hover:border-white whitespace-nowrap transition-colors"
       >
-        <span class="text-[#00A8E1] font-extrabold">alexa</span>
-        <span>ile alışveriş</span>
-      </button>
+        {{ item.label }}
+      </NuxtLink>
 
-      <!-- Prime Hover Popover (not clipped by overflow on md+) -->
+      <!-- Prime Hover Popover -->
       <div
         class="relative shrink-0"
         @mouseenter="showPrimeMenu = true"
@@ -73,24 +76,26 @@ const navLinks = [
         </Transition>
       </div>
 
-      <div class="flex items-center gap-0.5 lg:gap-1 overflow-x-auto no-scrollbar min-w-0 flex-1">
-        <NuxtLink
-          v-for="item in navLinks"
-          :key="item.to"
-          :to="item.to"
-          class="shrink-0 px-2 py-1 rounded border border-transparent hover:border-white whitespace-nowrap transition-colors"
-        >
-          {{ item.label }}
-        </NuxtLink>
-      </div>
+      <NuxtLink
+        v-for="item in rightLinks"
+        :key="item.label"
+        :to="item.to"
+        class="shrink-0 px-2 py-1 rounded border border-transparent hover:border-white whitespace-nowrap transition-colors"
+      >
+        {{ item.label }}
+      </NuxtLink>
 
+      <!-- Right Promo Strip (matches official Amazon.com.tr blue banner) -->
       <div class="ml-auto hidden xl:flex shrink-0 pl-2">
         <NuxtLink
-          to="/premium-beauty"
-          class="inline-flex items-center gap-1 rounded-full bg-gradient-to-r from-[#d8a7b1] via-[#b85d43] to-[#c7511f] px-3 py-1 text-xs font-bold text-white shadow-sm hover:brightness-110 transition-all"
+          to="/deals"
+          class="inline-flex items-center gap-2 rounded bg-gradient-to-r from-[#0066ff] to-[#008cff] px-3 py-0.5 text-white hover:brightness-110 transition-all leading-tight"
         >
-          <span>Premium bakım ve kozmetik mağazası</span>
-          <AtomsBaseIcon name="chevron-right" :size="13" />
+          <span class="flex flex-col text-right">
+            <span class="text-xs font-extrabold">Fiyatları dondurduk</span>
+            <span class="text-[10px] opacity-95">Son dönemlerin en düşük fiyatları</span>
+          </span>
+          <AtomsBaseIcon name="chevron-right" :size="18" />
         </NuxtLink>
       </div>
     </div>
